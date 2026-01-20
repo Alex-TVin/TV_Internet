@@ -1,0 +1,211 @@
+    <!DOCTYPE html>
+    <html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Интернет и ТВ в Котласе</title>
+        <style>
+            :root {
+                --primary: #0062cc;
+                --secondary: #28a745;
+                --bg: #f0f2f5;
+                --text: #333;
+            }
+
+            body {
+                font-family: 'Segoe UI', Roboto, sans-serif;
+                background-color: var(--bg);
+                margin: 0;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                min-height: 100vh;
+                padding: 10px;
+                color: var(--text);
+            }
+
+            .container {
+                max-width: 650px;
+                width: 100%;
+                background: white;
+                border-radius: 25px;
+                box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+                overflow: hidden;
+            }
+
+            .header {
+                background: linear-gradient(rgba(0, 50, 120, 0.502), rgba(0, 115, 255, 0.292)), 
+                            url('шапка.jpg');
+                background-size: cover;
+                background-position: center;
+                color: white;
+                padding: 80px 20px; 
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                min-height: 160px;
+            }
+
+            .header h1 {
+                margin: 0;
+                font-size: 30px; 
+                text-transform: uppercase;
+                letter-spacing: 1px;
+                color: #ffffff;
+            }
+
+            .header p {
+                margin-top: 10px;
+                opacity: 0.9;
+                font-weight: 400;
+                font-size: 20px;
+                color: #ffffff;
+            }
+
+            .services {
+                padding: 15px;
+            }
+
+            .service-card {
+                display: flex;
+                flex-direction: column;
+                background: #fff;
+                border: 1px solid #eee;
+                border-radius: 15px;
+                padding: 15px;
+                margin-bottom: 12px;
+                transition: transform 0.2s;
+            }
+
+            @media (min-width: 400px) {
+                .service-card {
+                    flex-direction: row;
+                    justify-content: space-between;
+                    align-items: center;
+                }
+            }
+
+            .service-card:hover {
+                transform: translateY(-3px);
+                box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            }
+
+            .service-info {
+                flex: 1;
+            }
+
+            .service-title {
+                display: block;
+                font-weight: bold;
+                font-size: 20px;
+                margin-bottom: 4px;
+            }
+
+            .service-desc {
+                font-size: 15px;
+                color: #454545;
+                line-height: 1.3;
+            }
+
+            .service-img {
+                width: 70px;
+                height: 70px;
+                border-radius: 12px;
+                background-size:cover ;
+                margin-right: 15px;
+                flex-shrink: 0;
+            }
+
+            .price {
+                font-weight: 800;
+                color: var(--primary);
+                white-space: nowrap;
+                margin-top: 10px;
+                font-size: 18px;
+            }
+
+            @media (min-width: 400px) {
+                .price {
+                    margin-top: 0;
+                    margin-left: 10px;
+                }
+            }
+
+            .footer {
+                padding: 0 15px 25px;
+                text-align: center;
+            }
+
+            .call-btn {
+                display: block;
+                background: var(--secondary);
+                color: white;
+                text-decoration: none;
+                padding: 16px;
+                border-radius: 50px;
+                font-weight: bold;
+                font-size: 18px;
+                box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+                transition: 0.3s;
+            }
+
+            .note {
+                font-size: 16px;
+                color: #4e4d4d;
+                margin-top: 15px;
+            }
+
+            @media (max-width: 350px) {
+                .header h1 { font-size: 20px; }
+                .service-title { font-size: 16px; }
+                .price { font-size: 16px; }
+            }
+        </style>
+    </head>
+    <body>
+
+    <div class="container">
+        <div class="header">
+            <h1>ИНТЕРНЕТ И ТВ</h1>
+            <p>Надежная установка и ремонт в Котласе</p>
+        </div>
+
+        <div class="services">
+            <div class="service-card">
+                <img src="i.webp" alt="Интернет" class="service-img">
+                <div class="service-info">
+                    <span class="service-title">Установка мобильного интернета</span>
+                    <span class="service-desc">Высокая скорость, стабильный сигнал для дома и дачи.</span>
+                </div>
+                <div class="price">от 10 000 р.</div>
+            </div>
+
+            <div class="service-card">  
+                <img src="спутник.png" alt="Интернет" class="service-img">
+                <div class="service-info">
+                    <span class="service-title">Установка спутниковой антенны</span>
+                    <span class="service-desc">Цифровое качество в любом районе.</span>
+                </div>
+                <div class="price">от 1 500 р.</div>
+            </div>
+
+            <div class="service-card">
+                <img src="ремонт.png" alt="Интернет" class="service-img">
+                <div class="service-info">
+                    <span class="service-title">Ремонт спутникового оборудования</span>
+                    <span class="service-desc">Диагностика и настройка ресиверов.</span>
+                </div>
+                <div class="price">Цена договорная</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p style="margin-bottom: 15px; font-size: 15px;">Для заказа и консультации звоните:</p>
+            <a href="tel:+79212473475" class="call-btn">ПОЗВОНИТЬ: +7 921 247 34 75</a>
+            <p class="note">*Все цены уточняются по телефону.</p>
+        </div>
+    </div>
+
+    </body>
+    </html>
